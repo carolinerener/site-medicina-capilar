@@ -18,7 +18,7 @@ Site institucional desenvolvido para uma clínica de medicina capilar, com foco 
 - Menu interativo
 - Animações com JavaScript
 - Estrutura otimizada para apresentação profissional
-- Informações de contato e localização
+  
 
 ---
 
